@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — happlied</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 0 20px;
+      color: #1f2937;
+      background: #ffffff;
+    }
+    h1 { font-size: 1.9rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid #e5e7eb; padding-bottom: 0.3rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.4rem; }
+    code { background: #f3f4f6; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.9em; }
+    .meta { color: #6b7280; font-size: 0.95rem; margin-bottom: 2rem; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for happlied</h1>
+  <p class="meta"><strong>Last updated:</strong> December 2, 2026</p>
+
+  <h2>1. Overview</h2>
+  <p><strong>happlied</strong> is a browser extension that helps you autofill job applications, manage saved jobs, and track your application pipeline. We do not operate a backend server, we do not collect analytics or telemetry, and we never sell, rent, or share your personal data with third parties.</p>
+
+  <h2>2. What Data You Enter &amp; What Is Stored</h2>
+  <p>All data you provide or save in the extension stays on your device inside Chrome's local storage:</p>
+  <ul>
+    <li><strong>IndexedDB (<code>JobMateDB</code>):</strong>
+      <ul>
+        <li>Personal details (name, email, phone, date of birth, gender, race/ethnicity, mailing address)</li>
+        <li>Professional links (LinkedIn, GitHub, portfolio, coding profiles, custom links)</li>
+        <li>Work authorization &amp; job preferences (preferred titles, work model, compensation, notice period, visa sponsorship, veteran/disability status)</li>
+        <li>Education history, work experience, skills, projects, and saved Q&amp;A answers</li>
+        <li>Uploaded resume PDF files (stored locally as file blobs)</li>
+        <li>Saved jobs and application tracker history (company, role, URL, status, notes, dates)</li>
+      </ul>
+    </li>
+    <li><strong><code>chrome.storage.local</code> (and <code>localStorage</code> fallback):</strong>
+      <ul>
+        <li>Extension preferences (<code>jobmate_settings</code>): AI toggle, selected AI provider, optional user-supplied AI API key, model name, highlight/sound/confidence-score preferences, and theme (<code>theme</code>, <code>calm</code>)</li>
+        <li>Certificates (<code>applymate_certificates</code>)</li>
+        <li>Floating button vertical position (<code>happlied_pill_top</code>)</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2>3. When Data Leaves Your Device</h2>
+  <p>Your data only leaves your device in two user-initiated situations:</p>
+  <ol>
+    <li><strong>Autofilling a job application page:</strong> When you trigger autofill on a job form, the extension fills the form fields on that specific webpage (<code>http://</code> or <code>https://</code>). The destination website receives whatever you choose to submit.</li>
+    <li><strong>Optional AI features (disabled by default):</strong> If you enable AI in Settings and enter your own API key, prompts containing the question/job text and relevant profile snippets are sent directly from your browser to the AI provider you selected:
+      <ul>
+        <li><strong>Groq:</strong> <code>https://api.groq.com/openai/v1/chat/completions</code></li>
+        <li><strong>Google Gemini:</strong> <code>https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent</code></li>
+      </ul>
+    </li>
+  </ol>
+  <p>Extension UI pages also load display fonts (<code>Caveat</code> and <code>Dancing Script</code>) from Google Fonts (<code>https://fonts.googleapis.com</code>); no profile or application data is sent in font requests.</p>
+
+  <h2>4. No Sale or Third-Party Sharing</h2>
+  <p>We do not sell, trade, or transfer your personal data to data brokers, advertisers, or analytics providers. Because we have no servers, we have no access to your profile, resumes, API keys, or job history.</p>
+
+  <h2>5. How to Delete Your Data</h2>
+  <p>You can delete your data at any time:</p>
+  <ul>
+    <li><strong>Inside the extension:</strong> Use the Clear/Reset data option in the extension Options page to wipe <code>JobMateDB</code> stores and local settings/certificates.</li>
+    <li><strong>Via Chrome:</strong> Uninstall the extension (<code>chrome://extensions</code> &rarr; <strong>Remove</strong>), which deletes all extension <code>IndexedDB</code>, <code>chrome.storage.local</code>, and extension <code>localStorage</code> data from your browser profile.</li>
+  </ul>
+
+  <h2>6. Contact</h2>
+  <p>If you have questions about this privacy policy, contact: <strong>YOUR_CONTACT_EMAIL@example.com</strong></p>
+</body>
+</html>
